@@ -1,10 +1,16 @@
-# Danish Hafid Wibisono
+<div align="center">
+
+<img src="./assets/hero.svg" alt="Terminal: whoami shows Danish Hafid Wibisono; focus is AI/ML, Data Science, Cybersecurity and Robotics" width="820" />
 
 **AI/ML · Data Science · Cybersecurity · Robotics**
 
-AI undergraduate at IPB University, Indonesia. I build systems end to end:
-machine-learning pipelines, backend APIs, and IoT devices that run on real hardware.
-I care about results measured against a baseline, and about writing down the limitations.
+AI undergraduate at IPB University, Indonesia
+
+</div>
+
+I build systems end to end: machine-learning pipelines, backend APIs, and IoT devices
+that run on real hardware. I care about results measured against a baseline, and about
+writing down the limitations.
 
 ---
 
@@ -24,7 +30,7 @@ I care about results measured against a baseline, and about writing down the lim
 - **Kaggle Datathon 2026** - Team entry on a tabular student-performance task.
 - **Dicoding** - Belajar Dasar AI and Belajar Dasar SQL certificates (2024).
 
-## What I've been building
+## Selected Work
 
 **[Ecosmart-Feeder](https://github.com/DanishXD/Ecosmart-Feeder)** `TypeScript`
 End-to-end smart aquaculture. ESP32 firmware publishes telemetry over MQTT every 5 seconds; a Fastify + TypeScript backend stores it (PostgreSQL, InfluxDB, Redis) and pushes alerts in realtime; an Expo app has nine screens for monitoring and control; a Python/Flask service predicts feeding times. Deployed on Render, Supabase, InfluxDB Cloud and HiveMQ.
@@ -38,9 +44,40 @@ Study summaries and a question bank for students - a small learning platform wit
 **[IOT_PROJECTCODE](https://github.com/DanishXD/IOT_PROJECTCODE)** `C++`
 Embedded experiments: PID line-following with calibrated sensors, TCS3200 colour detection, and an ESP32 shade-net controller.
 
+<details>
+<summary><b>More things I've built</b> - click to expand</summary>
+
+| Project | Stack | What it is |
+|---|---|---|
+| ARTESION Finance Dashboard | React 19 · Supabase | Internal finance dashboard: multi-user auth, GoPay CSV import, PDF statement parsing, reconciliation |
+| Danish Portfolio | Next.js · GSAP | Bilingual portfolio with a sandboxed interactive terminal and Playwright e2e |
+| Log Integrity Checker | Python · SHA-256 | CLI that detects tampered log lines against a known-good baseline |
+| ESP32 Shade Net Controller | ESP32 · DHT11 · servo | Automated shade net driven by temperature and humidity |
+| PID Line-Following Robot | Arduino · PID | Line follower with tuned PID and calibrated sensors |
+| Agricultural Productivity ML | Python · scikit-learn | Yield regression and productivity classification, leakage-aware |
+
+</details>
+
+## Contributions
+
+<img src="./profile-3d-contrib/profile-night-view.svg" alt="3D isometric contribution graph" width="820" />
+
+<details>
+<summary><b>Easter egg</b> - a snake that eats my contributions</summary>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DanishXD/DanishXD/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DanishXD/DanishXD/output/github-snake.svg" />
+  <img alt="Snake animation eating the contribution graph" src="https://raw.githubusercontent.com/DanishXD/DanishXD/output/github-snake.svg" />
+</picture>
+
+</details>
+
 ## Beyond the keyboard
 
-- **ARTESION** - Secretary-Treasurer, Fund Division (2026). Tracks finances across 7 product SKUs and built the internal dashboard the organization runs on (React 19, Supabase, GoPay CSV import, Bank Jago PDF parsing).
+- **ARTESION** - Secretary-Treasurer, Fund Division (2026). Tracks finances across 7 product SKUs and built the internal dashboard the organization runs on.
 - **SPECTRA 2026** - Treasurer, Operations Division.
 - **IPB University** - Course Coordinator (PJ) for Multi-Agent Systems, linking students, TAs and the lecturer.
 - **IT Today 2025** - Committee, Entrepreneurship & Consumption.
@@ -60,7 +97,3 @@ Embedded experiments: PID line-following with calibrated sensors, TCS3200 colour
 ## Connect
 
 [LinkedIn](https://linkedin.com/in/danishafid) · [Instagram](https://instagram.com/danishafid) · [GitHub](https://github.com/DanishXD)
-
-<!-- Optional: compact stats card (uncomment if you want it)
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=DanishXD&show_icons=true&hide_title=true&hide_border=true&theme=transparent&rank_icon=github)
--->
